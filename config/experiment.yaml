@@ -1,0 +1,10 @@
+experiment:
+  embedding_model: "all-MiniLM-L6-v2"
+  chunk_size: 512
+  chunk_overlap: 50
+  top_k: 5
+  queries:
+    - "What is retrieval-augmented generation?"
+    - "How does chunking affect retrieval quality?"
+  collection: "evalforge_chunks"
+  batch_size: 64

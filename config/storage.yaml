@@ -1,0 +1,17 @@
+postgres:
+  host: localhost
+  port: 5432
+  dbname: evalforge
+  user: evalforge
+  password: evalforge
+
+mongodb:
+  uri: mongodb://localhost:27017
+  database: evalforge
+  collection: documents
+
+milvus:
+  host: localhost
+  port: 19530
+  collection: evalforge_chunks
+  dim: 384
