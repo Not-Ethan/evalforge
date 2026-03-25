@@ -1,0 +1,77 @@
+{
+  "tasks": [
+    {
+      "id": "task-1",
+      "description": "Set up project skeleton: requirements.txt, evalforge/__init__.py, config templates, .gitignore, and importable stub modules",
+      "files": [
+        "requirements.txt",
+        "evalforge/__init__.py",
+        "evalforge/db.py",
+        "evalforge/ingestion.py",
+        "evalforge/embeddings.py",
+        "evalforge/experiment.py",
+        "evalforge/scorer.py",
+        "evalforge/reporter.py",
+        "dags/__init__.py",
+        "dags/evalforge_pipeline.py",
+        "config/experiment.yaml",
+        "config/storage.yaml",
+        ".gitignore"
+      ],
+      "test_file": "tests/unit/test_task_1_setup.py",
+      "architecture_file": "architecture/task-1.md"
+    },
+    {
+      "id": "task-2",
+      "description": "Implement evalforge/db.py: connection factory functions for PostgreSQL, MongoDB, and Milvus, plus schema initializer",
+      "files": [
+        "evalforge/db.py"
+      ],
+      "test_file": "tests/unit/test_task_2_db.py",
+      "architecture_file": "architecture/task-2.md"
+    },
+    {
+      "id": "task-3",
+      "description": "Implement ETL ingestion pipeline (evalforge/ingestion.py) and embedding wrapper (evalforge/embeddings.py) with Click CLI entry points",
+      "files": [
+        "evalforge/ingestion.py",
+        "evalforge/embeddings.py"
+      ],
+      "test_file": "tests/unit/test_task_3_ingestion.py",
+      "architecture_file": "architecture/task-3.md"
+    },
+    {
+      "id": "task-4",
+      "description": "Implement experiment runner (evalforge/experiment.py) and LLM scorer (evalforge/scorer.py) with heuristic and LLM-as-judge scoring",
+      "files": [
+        "evalforge/experiment.py",
+        "evalforge/scorer.py",
+        "config/experiment.yaml"
+      ],
+      "test_file": "tests/unit/test_task_4_experiment_scorer.py",
+      "architecture_file": "architecture/task-4.md"
+    },
+    {
+      "id": "task-5",
+      "description": "Implement CLI reporter, Airflow DAG, pytest test suite, Dockerfile, docker-compose.yml, Jenkinsfile, ADRs, and README",
+      "files": [
+        "evalforge/reporter.py",
+        "dags/evalforge_pipeline.py",
+        "tests/test_ingestion.py",
+        "tests/test_experiment.py",
+        "tests/test_scorer.py",
+        "Dockerfile",
+        "docker-compose.yml",
+        "Jenkinsfile",
+        "docs/decisions/adr-001-milvus-over-elasticsearch.md",
+        "docs/decisions/adr-002-airflow-over-kafka.md",
+        "docs/decisions/adr-003-cli-reporter-over-graphql.md",
+        "docs/decisions/adr-004-no-redis-cache.md",
+        "docs/decisions/adr-005-airflow-over-lambda.md",
+        "README.md"
+      ],
+      "test_file": "tests/unit/test_task_5_reporter_dag.py",
+      "architecture_file": "architecture/task-5.md"
+    }
+  ]
+}
