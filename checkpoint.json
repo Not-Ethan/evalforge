@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "workspace": "/app/projects/project-a5d0ec26",
+  "job_description": "Job Title\nSoftware Engineering Intern, Consumer AIJob Description\nThis People Inc. internship is full time position starting in June and finishing May 2027.\nAbout the Team:\nWe are a small, high-impact AI Product R&D team building experimental AI systems that frequently become customer-facing products. Our work moves quickly from idea to implementation, and the systems we design are built with real users and real scale in mind.\nOperating with high agility and minimal bureaucracy, we take ownership from concept through execution. As a focused group with strong visibility across the organization, our prototypes can evolve into core product features used at scale.\nWe work in fast-moving problem spaces where stakeholder priorities and experiment results shape what we build next. That means high urgency, collaborative reprioritization, and meaningful ownership for every engineer on the team.\nIf you want to build AI systems that matter, this is the environment to do it.\nAbout the Role:\u00a0\nAs an intern on this team, you will operate as a junior AI engineer with a strong data and systems mindset. You will work with a broad range of internal data assets and rich metadata to design and build tools and pipelines that extract, transform, and derive meaningful signals that power AI experimentation and product development.\nYou will contribute to building and evolving our infrastructure. As you gain context and ownership, you\u2019ll have opportunities to identify improvements, propose new ideas, and implement lightweight user experiences to demonstrate concepts end-to-end.\nThis role is hands-on and deeply technical. You will work across data pipelines, orchestration, evaluation frameworks, and AI tooling; developing a systems-level understanding of how modern AI features move from prototype to production. You\u2019ll gain exposure to real-world data engineering practices and the full lifecycle of AI system development within a fast-moving, production-oriented environment.\nCore Responsibilities\nData Engineering\nMaintain and extend Python-based ETL pipelines\n\nProcess and transform large datasets stored in MongoDB, S3, and Postgres\n\nImprove reliability, clarity, and maintainability of data workflows\n\nContainerize services using Docker and work within CI/CD pipelines (Jenkins)\n\nWrite clear documentation and README files so other teams can understand and adapt your code\n\nAI Experimentation & Evaluation\nWrite scripts to evaluate and score model outputs\n\nCompare model performance across prompts, embeddings, and configurations\n\nRun retrieval experiments using Milvus\n\nIterate on prompts and log experiment results clearly\n\nContribute to benchmarking efforts; exceptional candidates may help formalize parts of an evaluation framework in partnership with a Principal Engineer\n\nFront-End & Tooling Contributions\nContribute to lightweight UI components when needed (HTML/CSS/JS)\n\nWork with GraphiQL and related developer tooling\n\nScript in other languages as needed (Apps Script, JavaScript, etc.)\n\nCommunication & Documentation\nMaintain clear research logs\n\nWrite Proof-of-Concept (PoC) summaries\n\nDocument engineering decisions\n\nCommunicate progress and blockers asynchronously via Slack\n\nPresent findings to stakeholders\n\nWhat We\u2019re Looking For:\nRequired\nCurrently pursuing (or recently completed) a Master\u2019s degree in Computer Science, Data Science, or a related field\n\nStrong proficiency in Python\n\nDemonstrated experience building and deploying:\nAt least one AI-related project (LLMs, RAG, model evaluation, etc.)\n\nAt least one data-intensive system (ETL pipelines, large-scale data processing, etc.)\n\nExperience working with Git in a collaborative setting\n\nStrong written communication skills (technical documentation, experiment summaries, clear Slack communication)\n\nAbility to independently scope and execute small projects after onboarding\n\nComfort working in a fast-moving, evolving AI landscape\n\nStrongly Preferred\nExperience with APIs\n\nExperience with MongoDB\n\nExposure to Airflow or workflow orchestration systems\n\nExperience evaluating model outputs or benchmarking AI systems\n\nExperience with Docker or CI/CD pipelines\n\nPrior internship or real-world engineering experience\n\nHow to Stand Out\nThe strongest candidates will demonstrate:\nA deployed AI system (not just a notebook) \u2014 something others can access, use, or review.\n\nA clear example of a data pipeline you built or significantly improved, including how you handled scale, reliability, or edge cases.\n\nBeing able to explain:\nA model comparison you ran\n\nA retrieval experiment you conducted\n\nOr a meaningful technical tradeoff you navigated.\n\nEvidence of strong written communication (a well-written README, blog post, research summary, or technical documentation).\n\nDemonstrate clear reasoning behind architectural decisions; not just a list of technologies used.\n\nIt is the policy of People Inc. to provide employment opportunities regardless of age, physical or mental disability, race, gender, sex, sexual orientation, or any other characteristic protected by applicable laws. In addition, the Company will provide reasonable accommodations for qualified individuals with disabilities.\u00a0Accommodation requests can be made by emailing hr@people.inc.\n#NMG#",
+  "project_name": "evalforge",
+  "job_id": "cmnlcr5jm000hqn017veuy04x",
+  "backend_url": "http://shipped-backend:3003",
+  "resume_path": null,
+  "commit_timeline": [
+    "2026-03-22T22:08:02.120015",
+    "2026-03-23T03:38:33.120015",
+    "2026-03-23T11:10:53.120015",
+    "2026-03-25T07:30:38.120015",
+    "2026-03-25T13:23:24.120015",
+    "2026-03-25T21:51:11.120015",
+    "2026-03-26T05:45:58.120015",
+    "2026-03-26T22:08:53.120015",
+    "2026-03-27T09:37:19.120015",
+    "2026-03-27T18:44:26.120015",
+    "2026-03-28T13:50:28.120015",
+    "2026-03-28T22:06:37.120015",
+    "2026-03-29T06:37:42.120015",
+    "2026-03-30T00:43:42.120015",
+    "2026-04-01T10:57:57.120015",
+    "2026-04-01T22:20:40.120015",
+    "2026-04-03T02:40:10.120015",
+    "2026-04-03T06:32:28.120015",
+    "2026-04-03T10:32:09.120015",
+    "2026-04-04T04:09:59.120015"
+  ],
+  "commit_index": 9,
+  "completed_stages": [
+    "architecture",
+    "ideation",
+    "implement",
+    "plan",
+    "pre_install",
+    "spec"
+  ],
+  "completed_tasks": [
+    "task-1",
+    "task-2",
+    "task-3",
+    "task-4"
+  ]
+}

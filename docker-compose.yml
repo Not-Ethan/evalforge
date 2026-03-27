@@ -1,0 +1,90 @@
+version: "3.9"
+
+services:
+  mongodb:
+    image: mongo:6
+    platform: linux/amd64
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_DATABASE: evalforge
+    volumes:
+      - mongo_data:/data/db
+
+  postgres:
+    image: postgres:15
+    platform: linux/amd64
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: evalforge
+      POSTGRES_USER: evalforge
+      POSTGRES_PASSWORD: evalforge
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  milvus:
+    image: milvusdb/milvus:v2.4.0
+    platform: linux/amd64
+    ports:
+      - "19530:19530"
+      - "9091:9091"
+    environment:
+      ETCD_ENDPOINTS: etcd:2379
+      MINIO_ADDRESS: minio:9000
+    command: milvus run standalone
+    volumes:
+      - milvus_data:/var/lib/milvus
+
+  airflow-webserver:
+    image: apache/airflow:2.9.1
+    platform: linux/amd64
+    depends_on:
+      - postgres
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://evalforge:evalforge@postgres/evalforge
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      PYTHONPATH: /app
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./config:/app/config
+      - ./evalforge:/app/evalforge
+    command: webserver
+
+  airflow-scheduler:
+    image: apache/airflow:2.9.1
+    platform: linux/amd64
+    depends_on:
+      - postgres
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://evalforge:evalforge@postgres/evalforge
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      PYTHONPATH: /app
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./config:/app/config
+      - ./evalforge:/app/evalforge
+    command: scheduler
+
+  evalforge-app:
+    build: .
+    platform: linux/amd64
+    depends_on:
+      - mongodb
+      - postgres
+      - milvus
+    environment:
+      PYTHONPATH: /app
+    volumes:
+      - ./config:/app/config
+      - ./evalforge:/app/evalforge
+      - ./tests:/app/tests
+
+volumes:
+  mongo_data:
+  postgres_data:
+  milvus_data:

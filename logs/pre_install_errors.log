@@ -1,0 +1,58 @@
+
+==================================================
+Failed: pip install -r requirements.txt in /app/projects/project-a5d0ec26
+Exit code: 1
+Stderr:
+  error: subprocess-exited-with-error
+  
+  × python setup.py egg_info did not run successfully.
+  │ exit code: 1
+  ╰─> [36 lines of output]
+      /usr/local/lib/python3.11/site-packages/setuptools/dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+      !!
+      
+              ********************************************************************************
+              Please consider removing the following classifiers in favor of a SPDX license expression:
+      
+              License :: OSI Approved :: GNU Library or Lesser General Public License (LGPL)
+      
+              See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+              ********************************************************************************
+      
+      !!
+        self._finalize_license_expression()
+      running egg_info
+      creating /tmp/pip-pip-egg-info-livh9wc4/psycopg2_binary.egg-info
+      writing /tmp/pip-pip-egg-info-livh9wc4/psycopg2_binary.egg-info/PKG-INFO
+      writing dependency_links to /tmp/pip-pip-egg-info-livh9wc4/psycopg2_binary.egg-info/dependency_links.txt
+      writing top-level names to /tmp/pip-pip-egg-info-livh9wc4/psycopg2_binary.egg-info/top_level.txt
+      writing manifest file '/tmp/pip-pip-egg-info-livh9wc4/psycopg2_binary.egg-info/SOURCES.txt'
+      
+      Error: pg_config executable not found.
+      
+      pg_config is required to build psycopg2 from source.  Please add the directory
+      containing pg_config to the $PATH or specify the full executable path with the
+      option:
+      
+          python setup.py build_ext --pg-config /path/to/pg_config build ...
+      
+      or with the pg_config option in 'setup.cfg'.
+      
+      If you prefer to avoid building psycopg2 from source, please install the PyPI
+      'psycopg2-binary' package instead.
+      
+      For further information please check the 'doc/src/install.rst' file (also at
+      <https://www.psycopg.org/docs/install.ht
+Stdout:
+Defaulting to user installation because normal site-packages is not writeable
+Collecting apache-airflow==2.9.1 (from -r requirements.txt (line 1))
+  Downloading apache_airflow-2.9.1-py3-none-any.whl.metadata (43 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.7/43.7 kB 6.7 MB/s eta 0:00:00
+Collecting pymongo==4.7 (from -r requirements.txt (line 2))
+  Downloading pymongo-4.7.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (22 kB)
+Collecting psycopg2-binary==2.9 (from -r requirements.txt (line 3))
+  Downloading psycopg2-binary-2.9.tar.gz (379 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 379.8/379.8 kB 51.1 MB/s eta 0:00:00
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'error'
+
